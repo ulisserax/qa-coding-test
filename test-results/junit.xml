@@ -1,0 +1,19 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="1" errors="0" time="15.258275000000001">
+<testsuite name="specs/bank-reconciliation.spec.ts" timestamp="2025-08-13T04:06:28.498Z" hostname="chromium" tests="2" failures="0" skipped="1" time="14.599" errors="0">
+<testcase name="Bank Reconciliation - Basic Testing › should display bank transactions correctly" classname="specs/bank-reconciliation.spec.ts" time="14.599">
+<system-out>
+<![CDATA[Second transaction ID: TXN-000002
+Total rows: 1000
+]]>
+</system-out>
+</testcase>
+<testcase name="Bank Reconciliation - Basic Testing › live debugging session" classname="specs/bank-reconciliation.spec.ts" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
